@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bachu Bhavish Chandra Keerthan — Software Developer & AI</title>
+    <meta
+      name="description"
+      content="Explore the portfolio of Bachu Bhavish Chandra Keerthan, B.Tech CSE (Data Science) student at CMRIT Hyderabad focused on software development, AI, DSA, and Unreal Engine."
+    />
+    <meta name="author" content="Bachu Bhavish Chandra Keerthan" />
+    <meta name="theme-color" content="#080B14" />
+
+    <!-- OpenGraph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Bachu Bhavish Chandra Keerthan" />
+    <meta property="og:title" content="Bachu Bhavish Chandra Keerthan — Software Developer & AI" />
+    <meta
+      property="og:description"
+      content="Explore the portfolio of Bachu Bhavish Chandra Keerthan, B.Tech CSE (Data Science) student at CMRIT Hyderabad focused on software development, AI, DSA, and Unreal Engine."
+    />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Bachu Bhavish Chandra Keerthan — Software Developer & AI" />
+    <meta
+      name="twitter:description"
+      content="Explore the portfolio of Bachu Bhavish Chandra Keerthan, B.Tech CSE (Data Science) student at CMRIT Hyderabad focused on software development, AI, DSA, and Unreal Engine."
+    />
+
+    <!-- Fonts: Space Grotesk (headings), Inter (body), JetBrains Mono (numerals/indices) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Bachu Bhavish Chandra Keerthan",
+        "jobTitle": "Software Developer",
+        "email": "mailto:bachubhavish07@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Hyderabad",
+          "addressCountry": "IN"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "CMR Institute of Technology"
+        },
+        "sameAs": [
+          "https://github.com/Bhavish-007",
+          "https://www.linkedin.com/in/bhavish07/"
+        ],
+        "knowsAbout": [
+          "Python",
+          "Java",
+          "C",
+          "C++",
+          "SQL",
+          "Data Structures and Algorithms",
+          "Object-Oriented Programming",
+          "Graph Algorithms",
+          "Artificial Intelligence",
+          "Machine Learning",
+          "Unreal Engine"
+        ]
+      }
+    </script>
+
+    <!-- Prevent theme flash before React mounts -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('portfolio-theme');
+          if (saved === 'light') {
+            document.documentElement.classList.remove('dark');
+          } else {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F5F7FC] text-[#0B1120] dark:bg-[#080B14] dark:text-[#EEF2FF] antialiased selection:bg-blue-500/25 selection:text-blue-700 dark:selection:text-blue-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
